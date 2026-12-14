@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "47944871392",
+  "run_id": "49402388199",
   "trigger": "workflow_dispatch",
-  "started_at": "2026-12-07T23:30:03.821464+00:00",
+  "started_at": "2026-12-14T21:54:52.190123+00:00",
   "scrape": {
     "attempted": 17,
     "ok": 16,
@@ -168,14 +168,14 @@
     "skipped": 1
   },
   "classify": {
-    "error": "401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}",
+    "error": "401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
     "chunks_in": 56
   },
-  "finished_at": "2026-12-07T23:33:16.863865+00:00",
+  "finished_at": "2026-12-14T21:58:06.297201+00:00",
   "status": "failed",
   "warnings": [
     "Run did not reach stage 5 (publish) \u2014 check which stage sections below are present.",
-    "Classification failed: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}",
+    "Classification failed: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
     "1 of 17 source(s) failed to scrape."
   ]
 }
